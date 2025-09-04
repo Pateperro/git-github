@@ -1,6 +1,12 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use PhpParser\Node\Stmt\Return_;
+
+Route::get('/contacto', function () {
+    return view("formulario");
+});
+
 
 Route::get('/', function () {
 
