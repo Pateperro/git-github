@@ -126,7 +126,7 @@
     <h1 id="titulo-form">Contacto</h1>
     <p class="subtitle">Déjanos tu nombre, correo y tu mensaje. Te responderemos pronto.</p>
 
-    <form action="#" method="post" novalidate>
+    <form action="{{route('contacto.store')}}" method="GET" novalidate>
       <div class="field">
         <label for="nombre">Nombre</label>
         <input
