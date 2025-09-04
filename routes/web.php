@@ -37,4 +37,29 @@ Route::get('/', function () {
 
     $messege.= "".($isLogin? "Ya estas logueado": "No estas logueado");
 
+    echo $messege;
+
+    echo "<br>";
+    echo "********************* Funciones *********************  <br><br> ";
+    echo "<br>";
+
+    echo printUser(age: $age, name: $name);
+
+    printUserWithCallBack(name: $name, age: $age, callable: function(){
+        echo "Esta es una funcion callback(lambda), saludos !!! <br>";
+    });
+
 });
+
+
+function printUser(string $name, int $age) {
+    return "El nombre del usuario es $name y su edad es $age años <br>";
+}
+
+
+function printUserWithCallBack(string $name, int $age, callable $callable){
+    
+    echo "Soy $name, tengo $age años <br>";
+    $callable();
+
+}
